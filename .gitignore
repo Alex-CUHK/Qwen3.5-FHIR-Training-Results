@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# Keep heavyweight model artifacts out of the results repository.
+*.safetensors
+*.pt
+*.bin
+checkpoint-*/
+
+# Local working artifacts.
+*.tmp
+*.bak

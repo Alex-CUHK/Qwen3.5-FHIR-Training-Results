@@ -1,0 +1,5 @@
+result_family,subdirectory,main_contents
+Qwen3.5 0.8B,eval_qwen35_08b_v1,split metrics; predictions; resource/source summaries; train/eval curves; figures
+Qwen3.5 2B,eval_qwen35_2b_v2,split metrics; predictions; resource/source summaries; train/eval curves; final 2B curve artifacts; figures
+Qwen3.5 4B,eval_qwen35_4b_v1,split metrics; predictions; resource/source summaries; train/eval curves; figures
+Qwen3.5 0.8B pre/post,qwen35_08b_pre_post_paper_figure_v2,pre/post quality-efficiency summaries and manuscript figure

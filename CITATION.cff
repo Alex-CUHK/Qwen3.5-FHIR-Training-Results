@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+title: Qwen3.5 FHIR Training Results
+message: Please cite the archived release DOI for the publication snapshot.
+authors:
+  - name: Alex-CUHK
+    email: alexus20568@gmail.com
