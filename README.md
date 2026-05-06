@@ -6,10 +6,10 @@ This repository contains the selected Qwen3.5 clinical-text-to-FHIR training and
 
 ## Included Result Folders
 
-- `eval_qwen35_08b_v1/`: Qwen3.5 0.8B evaluation outputs.
-- `eval_qwen35_2b_v2/`: Qwen3.5 2B evaluation outputs, including the `2b_final/` learning-curve artifacts.
-- `eval_qwen35_4b_v1/`: Qwen3.5 4B evaluation outputs.
-- `qwen35_08b_pre_post_paper_figure_v2/`: pre/post comparison figure and summary tables for the 0.8B model.
+- `eval_qwen35_08b/`: Qwen3.5 0.8B evaluation outputs.
+- `eval_qwen35_2b/`: Qwen3.5 2B evaluation outputs, including the `2b_final/` learning-curve artifacts.
+- `eval_qwen35_4b/`: Qwen3.5 4B evaluation outputs.
+- `qwen35_08b_pre_post_paper_figure/`: pre/post comparison figure and summary tables for the 0.8B model.
 
 ## Main Artifact Types
 
